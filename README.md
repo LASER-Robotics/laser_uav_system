@@ -110,6 +110,10 @@ Airframe parameters include mass, inertia, motor allocation and thrust calibrati
 | [laser_uav_drivers](https://github.com/LASER-Robotics/laser_uav_drivers) | Sensor drivers and SDK wrappers for physical UAVs. |
 | [laser_uav_deployment](https://github.com/LASER-Robotics/laser_uav_deployment) | Deployment tools for onboard computers. |
 
+## AI assistant skills
+
+For guided configuration, simulation, algorithm integration, flight-log analysis and troubleshooting with Codex, Claude Code or other Agent Skills-compatible clients, see [laser_uav_skills](https://github.com/LASER-Robotics/laser_uav_skills).
+
 ## License
 
 LUS is distributed under the [BSD 3-Clause license](LICENSE). Component repositories and bundled dependencies retain their own licenses.
